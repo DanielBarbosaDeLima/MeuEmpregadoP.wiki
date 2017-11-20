@@ -4,8 +4,8 @@
 Descrição: O sistema deve apresentar ao usuário a opção de contratar ao seu novo contratado um seguro de vida no tempo que que durar o contrato.
 Ator: Empregador
 ### Pré-condições:
-•	Sistema deve estar devidamente conectado à internet.
-•	O sistema deve estar conectado com o banco de dados.
+* Sistema deve estar devidamente conectado à internet.
+* O sistema deve estar conectado com o banco de dados.
 ### Fluxo Principal
 1.	Quando for fazer o contrato o empregador tem a opção de contratar um seguro de vida.
 2.	O sistema ativa o CS09 – Contratar seguro de vida.
@@ -15,9 +15,11 @@ Ator: Empregador
 6.	O empregador aceita os termos e condições do contrato.
 7.	O sistema salva o contrato.
 8.	O sistema retorna ao caso de uso Contratar Empregado.
+
 **Fluxo Alternativo (4) Empregador não aceita os valores propostos**
 a) O empregador clicar em Cancelar.
 b) O sistema retorna ao caso de uso Contratar Empregado.
+
 **Fluxo Alternativo (7) Empregador não aceita as condições do contrato**
 a) O empregador clicar em Cancelar.
 b) O sistema retorna ao caso de uso Contratar Empregado.
@@ -26,8 +28,8 @@ b) O sistema retorna ao caso de uso Contratar Empregado.
 Descrição: O sistema deve apresentar ao usuário uma lista de contratos de seguro realizados pelo sistema.
 Ator: Seguradora
 ### Pré-condições:
-•	Sistema deve estar devidamente conectado à internet.
-•	O sistema deve estar conectado com o banco de dados.
+* Sistema deve estar devidamente conectado à internet.
+* O sistema deve estar conectado com o banco de dados.
 ### Fluxo Principal
 1.	O usuário seleciona a opção lista de contratos.
 2.	Sistema o redireciona para o CS10-Consultar contratos de seguro.
@@ -36,8 +38,8 @@ Ator: Seguradora
 Descrição: O sistema deve permitir a realização do cancelamento do contrato de seguro.
 Ator: Seguradora
 ### Pré-condições:
-•	Sistema deve estar devidamente conectado à internet.
-•	O sistema deve estar conectado com o banco de dados.
+* Sistema deve estar devidamente conectado à internet.
+* O sistema deve estar conectado com o banco de dados.
 ### Fluxo Principal
 1.	O usuário seleciona o contrato a ser rescindido.
 2.	Sistema o redireciona para o CS11 – Rescindir Contrato de Seguro.
@@ -49,8 +51,8 @@ Ator: Seguradora
 Descrição: O sistema deve apresentar ao usuário uma lista de planos de seguro disponíveis no sistema.
 Ator: Seguradora
 ### Pré-condições:
-•	Sistema deve estar devidamente conectado à internet.
-•	O sistema deve estar conectado com o banco de dados.
+* Sistema deve estar devidamente conectado à internet.
+* O sistema deve estar conectado com o banco de dados.
 ### Fluxo Principal
 1.	O usuário seleciona a opção lista de planos de seguro.
 2.	Sistema o redireciona para o CS12 - Consultar planos de seguro.
@@ -59,8 +61,8 @@ Ator: Seguradora
 Descrição: O sistema deve permitir a alteração dos planos de seguro.
 Ator: Seguradora
 ### Pré-condições:
-•	Sistema deve estar devidamente conectado à internet.
-•	O sistema deve estar conectado com o banco de dados.
+* Sistema deve estar devidamente conectado à internet.
+* O sistema deve estar conectado com o banco de dados.
 ### Fluxo Principal
 1.	O usuário seleciona o plano a ser alterado.
 2.	Sistema o redireciona para o CS13 – Alterar Planos de Seguro.
