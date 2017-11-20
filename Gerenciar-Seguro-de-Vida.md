@@ -39,9 +39,10 @@ Ator: Seguradora
 ### Fluxo Principal
 1.	O usuário seleciona a opção lista de contratos.
 2.	Sistema o redireciona para o CS10-Consultar contratos de seguro.
-3.	Sistema apresenta os contratos realizados
+3.	Sistema apresenta os contratos realizados.
 # CS11 – Rescindir Contrato de Seguro
 Descrição: O sistema deve permitir a realização do cancelamento do contrato de seguro.
+
 Ator: Seguradora
 ### Pré-condições:
 * Sistema deve estar devidamente conectado à internet.
