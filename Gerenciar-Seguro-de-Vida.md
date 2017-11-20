@@ -2,6 +2,7 @@
 ![](https://github.com/DanielBarbosaDeLima/MeuEmpregadoP/blob/master/WebContent/doc/Caso%20de%20Uso.jpg)
 # CS09 – Contratar Seguro de Vida
 Descrição: O sistema deve apresentar ao usuário a opção de contratar ao seu novo contratado um seguro de vida no tempo que que durar o contrato.
+
 Ator: Empregador
 ### Pré-condições:
 * Sistema deve estar devidamente conectado à internet.
@@ -17,15 +18,20 @@ Ator: Empregador
 8.	O sistema retorna ao caso de uso Contratar Empregado.
 
 **Fluxo Alternativo (4) Empregador não aceita os valores propostos**
+
 a) O empregador clicar em Cancelar.
+
 b) O sistema retorna ao caso de uso Contratar Empregado.
 
 **Fluxo Alternativo (7) Empregador não aceita as condições do contrato**
+
 a) O empregador clicar em Cancelar.
+
 b) O sistema retorna ao caso de uso Contratar Empregado.
 
 # CS10 – Consultar Contratos de Seguro
 Descrição: O sistema deve apresentar ao usuário uma lista de contratos de seguro realizados pelo sistema.
+
 Ator: Seguradora
 ### Pré-condições:
 * Sistema deve estar devidamente conectado à internet.
@@ -49,6 +55,7 @@ Ator: Seguradora
 6.	Sistema anula o contrato.
 # CS12 – Consultar Planos de Seguro
 Descrição: O sistema deve apresentar ao usuário uma lista de planos de seguro disponíveis no sistema.
+
 Ator: Seguradora
 ### Pré-condições:
 * Sistema deve estar devidamente conectado à internet.
@@ -59,6 +66,7 @@ Ator: Seguradora
 3.	Sistema apresenta os planos cadastrados.
 # CS13 – Alterar Planos de Seguro
 Descrição: O sistema deve permitir a alteração dos planos de seguro.
+
 Ator: Seguradora
 ### Pré-condições:
 * Sistema deve estar devidamente conectado à internet.
